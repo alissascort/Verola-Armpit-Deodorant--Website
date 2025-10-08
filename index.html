@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verola Ampit Deodorant - Natural Chinese Herbal Formula</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #ff9800;
+            --primary-green: #10b981;
+            --dark-text: #1f2937;
+            --light-text: #6b7280;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-orange);
+        }
+
+        .shop-btn {
+            background: var(--primary-orange);
+            color: var(--white);
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+        }
+
+        .shop-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 152, 0, 0.4);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark-text);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #e0f2f1 0%, #f0fdf4 50%, #fef3c7 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 6rem 2rem 4rem;
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            animation: fadeInLeft 1s ease;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary-orange);
+            color: var(--white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .hero h1 .highlight-orange {
+            color: var(--primary-orange);
+        }
+
+        .hero h1 .highlight-green {
+            color: var(--primary-green);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--light-text);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--primary-orange);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(255, 152, 0, 0.3);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(255, 152, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary-green);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-green);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 0.5rem;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover .feature-icon {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-item span {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: fadeInRight 1s ease;
+        }
+
+        .product-3d {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            animation: float 6s ease-in-out infinite;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.2));
+        }
+
+        .product-3d:hover {
+            transform: scale(1.05) rotateY(10deg);
+        }
+
+        /* Floating Particles */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0.6;
+            animation: floatParticle 8s ease-in-out infinite;
+        }
+
+        .particle-1 {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            top: 10%;
+            left: 5%;
+            animation-delay: 0s;
+        }
+
+        .particle-2 {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            top: 60%;
+            left: 10%;
+            animation-delay: 2s;
+        }
+
+        .particle-3 {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            top: 30%;
+            right: 10%;
+            animation-delay: 4s;
+        }
+
+        .particle-4 {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #10b981, #34d399);
+            bottom: 15%;
+            right: 15%;
+            animation-delay: 6s;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 2rem;
+            background: var(--white);
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        .section-header h2 .highlight-orange {
+            color: var(--primary-orange);
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: var(--light-text);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 600px;
+        }
+
+        .about-product {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            position: relative;
+            z-index: 2;
+            animation: float 6s ease-in-out infinite;
+            filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+        }
+
+        .circle-image {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid var(--white);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            z-index: 3;
+        }
+
+        .circle-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .circle-image:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .circle-1 {
+            top: 10%;
+            right: -10%;
+            animation: floatCircle 5s ease-in-out infinite;
+        }
+
+        .circle-2 {
+            bottom: 15%;
+            left: -5%;
+            animation: floatCircle 5s ease-in-out infinite 2.5s;
+        }
+
+        .decorative-circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.4;
+            z-index: 1;
+        }
+
+        .deco-1 {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            top: 5%;
+            left: 5%;
+            animation: floatParticle 8s ease-in-out infinite;
+        }
+
+        .deco-2 {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            bottom: 10%;
+            right: 5%;
+            animation: floatParticle 8s ease-in-out infinite 4s;
+        }
+
+        .about-details {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .about-intro {
+            margin-bottom: 2rem;
+        }
+
+        .about-intro .section-badge {
+            margin-bottom: 1rem;
+        }
+
+        .about-intro h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        .about-intro h3 .highlight-green {
+            color: var(--primary-green);
+        }
+
+        .about-intro p {
+            font-size: 1.1rem;
+            color: var(--light-text);
+            line-height: 1.8;
+        }
+
+        .feature-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .feature-card {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--white);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card-content h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .feature-card-content p {
+            color: var(--light-text);
+            line-height: 1.6;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            padding: 6rem 2rem;
+            background: var(--bg-light);
+        }
+
+        .benefits-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 0;
+        }
+
+        .benefit-card.blue::before {
+            background: linear-gradient(135deg, #60a5fa, #3b82f6);
+        }
+
+        .benefit-card.green::before {
+            background: linear-gradient(135deg, #34d399, #10b981);
+        }
+
+        .benefit-card.orange::before {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+        }
+
+        .benefit-card.pink::before {
+            background: linear-gradient(135deg, #f472b6, #ec4899);
+        }
+
+        .benefit-card:hover::before {
+            opacity: 1;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .benefit-card:hover .benefit-content {
+            color: var(--white);
+        }
+
+        .benefit-card:hover .benefit-icon {
+            background: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+        }
+
+        .benefit-content {
+            position: relative;
+            z-index: 1;
+            transition: color 0.3s ease;
+        }
+
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card.blue .benefit-icon {
+            background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+        }
+
+        .benefit-card.green .benefit-icon {
+            background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+        }
+
+        .benefit-card.orange .benefit-icon {
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+        }
+
+        .benefit-card.pink .benefit-icon {
+            background: linear-gradient(135deg, #fce7f3, #fbcfe8);
+        }
+
+        .benefit-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .benefit-content p {
+            color: var(--light-text);
+            line-height: 1.6;
+            transition: color 0.3s ease;
+        }
+
+        .benefit-card:hover .benefit-content p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .decorative-blob {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.3;
+            z-index: 0;
+        }
+
+        .benefit-card.blue .decorative-blob {
+            width: 150px;
+            height: 150px;
+            background: #3b82f6;
+            bottom: -50px;
+            right: -50px;
+        }
+
+        .benefit-card.green .decorative-blob {
+            width: 150px;
+            height: 150px;
+            background: #10b981;
+            bottom: -50px;
+            right: -50px;
+        }
+
+        .benefit-card.orange .decorative-blob {
+            width: 150px;
+            height: 150px;
+            background: #f59e0b;
+            bottom: -50px;
+            right: -50px;
+        }
+
+        .benefit-card.pink .decorative-blob {
+            width: 150px;
+            height: 150px;
+            background: #ec4899;
+            bottom: -50px;
+            right: -50px;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+
+        .reviews-stats {
+            max-width: 1400px;
+            margin: 0 auto 3rem;
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-orange);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--light-text);
+            font-size: 1rem;
+        }
+
+        .reviews-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: var(--bg-light);
+            border-radius: 20px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff9800, #f59e0b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .review-info h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .review-date {
+            font-size: 0.9rem;
+            color: var(--light-text);
+        }
+
+        .review-rating {
+            display: flex;
+            gap: 0.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .star {
+            color: #fbbf24;
+            font-size: 1.2rem;
+        }
+
+        .review-text {
+            color: var(--light-text);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .verified-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 2rem;
+            background: var(--bg-light);
+        }
+
+        .contact-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .contact-info p {
+            color: var(--light-text);
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: var(--dark-text);
+        }
+
+        .contact-method:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-method-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .contact-method-icon.whatsapp {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: var(--white);
+        }
+
+        .contact-method-icon.email {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: var(--white);
+        }
+
+        .contact-method-icon.phone {
+            background: linear-gradient(135deg, #ff9800, #f57c00);
+            color: var(--white);
+        }
+
+        .contact-method-text h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-method-text p {
+            color: var(--light-text);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark-text);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .submit-btn:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-text);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-section p {
+            color: #9ca3af;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-orange);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--primary-orange);
+            transform: translateY(-3px);
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background: #059669;
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: #9ca3af;
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            z-index: 999;
+            transition: all 0.3s ease;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+            color : #fff;
+        }
+
+        /* Animations */
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes floatParticle {
+            0%, 100% {
+                transform: translate(0, 0);
+            }
+            25% {
+                transform: translate(20px, -20px);
+            }
+            50% {
+                transform: translate(-20px, 20px);
+            }
+            75% {
+                transform: translate(20px, 20px);
+            }
+        }
+
+        @keyframes floatCircle {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 30px rgba(37, 211, 102, 0.7);
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero-content,
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .hero-image,
+            .about-visual {
+                order: -1;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-header h2 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: var(--white);
+                flex-direction: column;
+                padding: 2rem;
+                transition: left 0.3s ease;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero {
+                padding: 5rem 1rem 3rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-features {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .benefits-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .circle-image {
+                width: 150px;
+                height: 150px;
+            }
+
+            .contact-form {
+                padding: 2rem;
+            }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+              <div class="logo">
+                    <img src="assets/d51216fd25b6e3cc5a80f6445e4206d28589c9b8.png" alt="Verola Logo" class="logo-img">
+                    <span class="logo-text">Verola</span>
+                </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="shop-btn">Shop Now</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="particle particle-1"></div>
+        <div class="particle particle-2"></div>
+        <div class="particle particle-3"></div>
+        <div class="particle particle-4"></div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="badge">
+                    ✨ Natural Chinese Herbal Formula
+                </div>
+                <h1>
+                    Stay Fresh for <span class="highlight-orange">21 Days</span><br>
+                    <span class="highlight-green">Naturally</span>
+                </h1>
+                <p>
+                    Experience unprecedented long-lasting freshness with Verola Ampit Deodorant. 
+                    Our revolutionary formula combines ancient Chinese herbal wisdom with modern 
+                    technology to keep you confident and odor-free for up to 21 days.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary">
+                        Shop Now
+                        <span>→</span>
+                    </a>
+                    <a href="#about" class="btn-secondary">
+                        Learn More
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">🌿</div>
+                        <span>100% Natural</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🛡️</div>
+                        <span>21 Days Protection</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <span>Clinically Tested</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/fefb331be4e8e0e8c75fdfeb121f8d73cdd5efb9.png" alt="Verola Product" class="product-3d" id="heroProduct">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="about">
+        <div class="section-header">
+            <h2>About <span class="highlight-orange">Verola</span></h2>
+            <p>Revolutionary deodorant technology meets ancient Chinese herbal wisdom</p>
+        </div>
+        <div class="about-content">
+            <div class="about-visual">
+                <div class="decorative-circle deco-1"></div>
+                <div class="decorative-circle deco-2"></div>
+                <img src="assets/fefb331be4e8e0e8c75fdfeb121f8d73cdd5efb9.png" alt="Verola Product" class="about-product">
+                <div class="circle-image circle-1">
+                    <img src="assets/57dafe24b55af9d5df804e02bc80d04f61c550ef.png" alt="Customer 1">
+                </div>
+                <div class="circle-image circle-2">
+                    <img src="assets/vero9.jpeg" alt="Customer 2">
+                </div>
+            </div>
+            <div class="about-details">
+                <div class="about-intro">
+                    <span class="section-badge">Premium Natural Formula</span>
+                    <h3>Made from Ancient <span class="highlight-green">Chinese Herbs</span></h3>
+                    <p>
+                        Verola Ampit Deodorant combines traditional Chinese herbal medicine with modern 
+                        technology to deliver unprecedented long-lasting freshness that protects you for 
+                        up to 21 days with just one application.
+                    </p>
+                </div>
+                <div class="feature-list">
+                    <div class="feature-card">
+                        <div class="feature-card-icon">🌿</div>
+                        <div class="feature-card-content">
+                            <h4>100% Natural Ingredients</h4>
+                            <p>Made exclusively from carefully selected Chinese herbs, completely free from harmful chemicals</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">🛡️</div>
+                        <div class="feature-card-content">
+                            <h4>Up to 21 Days Protection</h4>
+                            <p>Revolutionary formula provides 7-21 days of freshness with a single application</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">✓</div>
+                        <div class="feature-card-content">
+                            <h4>Safe & Gentle</h4>
+                            <p>Paraben-free, chemical-free, and so gentle it's even safe for oral consumption</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">🔬</div>
+                        <div class="feature-card-content">
+                            <h4>Clinically Tested</h4>
+                            <p>Thoroughly tested for safety and effectiveness in clinical environments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits fade-in" id="product">
+        <div class="section-header">
+            <span class="section-badge">✨ Why Choose Verola</span>
+            <h2>Unmatched <span class="highlight-orange">Benefits</span></h2>
+            <p>Experience the revolutionary difference that sets Verola apart from ordinary deodorants</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card blue">
+                <div class="decorative-blob"></div>
+                <div class="benefit-content">
+                    <div class="benefit-icon">📅</div>
+                    <h3>Long-lasting up to 21 days</h3>
+                    <p>Incredibly long-lasting formula offers unmatched protection for weeks, not hours</p>
+                </div>
+            </div>
+            <div class="benefit-card green">
+                <div class="decorative-blob"></div>
+                <div class="benefit-content">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>No sweating or odor</h3>
+                    <p>Complete 100% reduction of body odor and excessive sweating from day one</p>
+                </div>
+            </div>
+            <div class="benefit-card orange">
+                <div class="decorative-blob"></div>
+                <div class="benefit-content">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>Natural Chinese herbal formula</h3>
+                    <p>Ancient wisdom meets modern science with pure, traditional Chinese herbs</p>
+                </div>
+            </div>
+            <div class="benefit-card pink">
+                <div class="decorative-blob"></div>
+                <div class="benefit-content">
+                    <div class="benefit-icon">💧</div>
+                    <h3>Safe and harmless</h3>
+                    <p>So natural and safe, it's suitable even for oral use and sensitive skin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews fade-in" id="reviews">
+        <div class="section-header">
+            <span class="section-badge">Customer Reviews</span>
+            <h2>What Our <span class="highlight-orange">Customers</span> Say</h2>
+            <p>Join thousands of satisfied customers who've experienced the life-changing benefits of Verola</p>
+        </div>
+        <div class="reviews-stats">
+            <div class="stat-item">
+                <span class="stat-number">+1.5M</span>
+                <span class="stat-label">People Loving</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">10k+</span>
+                <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Satisfaction Rate</span>
+            </div>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">SO</div>
+                    <div class="review-info">
+                        <h4>Sarah O'Brien</h4>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    I was skeptical at first, but Verola truly works! I applied it once and didn't need to 
+                    reapply for almost 3 weeks. It's completely changed my daily routine and boosted my confidence.
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">AC</div>
+                    <div class="review-info">
+                        <h4>Abigail Chen</h4>
+                        <span class="review-date">1 month ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    As someone with very sensitive skin, I've tried everything. Verola is the first deodorant 
+                    that doesn't irritate my skin while actually working better than anything I've used before.
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">EL</div>
+                    <div class="review-info">
+                        <h4>Emily Larson</h4>
+                        <span class="review-date">3 weeks ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    I love that it's made from natural Chinese herbs! No more worrying about harsh chemicals. 
+                    Plus, the 21-day protection means I can travel light without packing deodorant.
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">JC</div>
+                    <div class="review-info">
+                        <h4>Josh Carter</h4>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    Game changer for athletes! I work out daily and sweat a lot, but Verola keeps me fresh 
+                    all day. The fact that one application lasts weeks is incredible.
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">LM</div>
+                    <div class="review-info">
+                        <h4>Lisa Martinez</h4>
+                        <span class="review-date">1 month ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    Best deodorant I've ever used! It's gentle on my skin, smells great, and actually delivers 
+                    on its promise. I've recommended it to all my friends and family.
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="review-avatar">JW</div>
+                    <div class="review-info">
+                        <h4>James Wilson</h4>
+                        <span class="review-date">3 weeks ago</span>
+                    </div>
+                </div>
+                <div class="review-rating">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                </div>
+                <p class="review-text">
+                    I was amazed by how well this works. No more daily applications, no more white marks on 
+                    clothes, and most importantly, no more odor. Verola is worth every penny!
+                </p>
+                <span class="verified-badge">✓ Verified</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="section-header">
+            <span class="section-badge">Get In Touch</span>
+            <h2>Ready to <span class="highlight-green">Get Started?</span></h2>
+            <p>Contact us today to order your Verola Ampit Deodorant and experience the difference</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Connect With Us</h3>
+                <p>
+                    We're here to help you experience the amazing benefits of Verola. Contact us through any 
+                    of these convenient channels.
+                </p>
+                <div class="contact-methods">
+                    <a href="https://wa.me/+255763323141" class="contact-method">
+                        <div class="contact-method-icon whatsapp">💬</div>
+                        <div class="contact-method-text">
+                            <h4>WhatsApp</h4>
+                            <p>+1(255) 675102365</p>
+                        </div>
+                    </a>
+                    <a href="mailto:info@verola.com" class="contact-method">
+                        <div class="contact-method-icon email">✉️</div>
+                        <div class="contact-method-text">
+                            <h4>Email</h4>
+                            <p>verola434@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="tel:+1234567890" class="contact-method">
+                        <div class="contact-method-icon phone">📞</div>
+                        <div class="contact-method-text">
+                            <h4>Phone / Fax</h4>
+                            <p>+(255) 763323141</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Send Us A Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-890">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us how we can help you..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                        <span>→</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🌿 VEROLA</h3>
+                <p>
+                    Revolutionary deodorant technology meets ancient Chinese herbal wisdom. 
+                    Stay fresh, stay confident, stay natural.
+                </p>
+                <!-- Social Icons -->
+                 <div class="social-links">
+                    <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Product</h3>
+                <ul class="footer-links">
+                    <li><a href="#">About Verola</a></li>
+                    <li><a href="#">Ingredients</a></li>
+                    <li><a href="#">Benefits</a></li>
+                    <li><a href="#">Reviews</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Customer Care</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Stay Fresh with Updates</h3>
+                <p>Sign up for our newsletter to get the latest news, offers, and wellness tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Verola. All rights reserved. Made with 💚 for your wellness.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/+255675102365" class="whatsapp-float" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.textContent = '☰';
+            });
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Header Scroll Effect
+        let lastScroll = 0;
+        const header = document.querySelector('header');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.05)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // 3D Product Interaction
+        const heroProduct = document.getElementById('heroProduct');
+        let isRotating = false;
+        let startX = 0;
+        let currentRotation = 0;
+
+        heroProduct.addEventListener('mousedown', (e) => {
+            isRotating = true;
+            startX = e.clientX;
+        });
+
+        document.addEventListener('mousemove', (e) => {
+            if (isRotating) {
+                const deltaX = e.clientX - startX;
+                currentRotation += deltaX * 0.5;
+                heroProduct.style.transform = `rotateY(${currentRotation}deg)`;
+                startX = e.clientX;
+            }
+        });
+
+        document.addEventListener('mouseup', () => {
+            isRotating = false;
+        });
+
+        // Touch support for mobile
+        heroProduct.addEventListener('touchstart', (e) => {
+            isRotating = true;
+            startX = e.touches[0].clientX;
+        });
+
+        document.addEventListener('touchmove', (e) => {
+            if (isRotating) {
+                const deltaX = e.touches[0].clientX - startX;
+                currentRotation += deltaX * 0.5;
+                heroProduct.style.transform = `rotateY(${currentRotation}deg)`;
+                startX = e.touches[0].clientX;
+            }
+        });
+
+        document.addEventListener('touchend', () => {
+            isRotating = false;
+        });
+
+        // Contact Form Submission
+        const contactForm = document.getElementById('contactForm');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would typically send the data to a server
+            console.log('Form submitted:', data);
+            
+            // Show success message
+            alert('Thank you for your message! We will get back to you soon.');
+            contactForm.reset();
+        });
+
+        // Newsletter Form
+        const newsletterForm = document.querySelector('.newsletter-form');
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = newsletterForm.querySelector('input').value;
+            console.log('Newsletter subscription:', email);
+            alert('Thank you for subscribing to our newsletter!');
+            newsletterForm.reset();
+        });
+
+        // Parallax Effect for Particles
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const particles = document.querySelectorAll('.particle');
+            
+            particles.forEach((particle, index) => {
+                const speed = (index + 1) * 0.1;
+                particle.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Add hover effect to benefit cards
+        const benefitCards = document.querySelectorAll('.benefit-card');
+        benefitCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Animate numbers on scroll
+        const animateNumbers = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = entry.target;
+                    const finalValue = target.textContent;
+                    const isPercentage = finalValue.includes('%');
+                    const isPlus = finalValue.includes('+');
+                    const numericValue = parseInt(finalValue.replace(/[^0-9.]/g, ''));
+                    
+                    let current = 0;
+                    const increment = numericValue / 50;
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= numericValue) {
+                            current = numericValue;
+                            clearInterval(timer);
+                        }
+                        
+                        let displayValue = Math.floor(current);
+                        if (isPlus) displayValue = '+' + displayValue;
+                        if (finalValue.includes('M')) displayValue += 'M';
+                        if (finalValue.includes('k')) displayValue += 'k';
+                        if (isPercentage) displayValue += '%';
+                        
+                        target.textContent = displayValue;
+                    }, 20);
+                    
+                    observer.unobserve(target);
+                }
+            });
+        };
+
+        const numberObserver = new IntersectionObserver(animateNumbers, {
+            threshold: 0.5
+        });
+
+        document.querySelectorAll('.stat-number').forEach(stat => {
+            numberObserver.observe(stat);
+        });
+    </script>
+</body>
+</html>
